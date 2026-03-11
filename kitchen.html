@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kitchen Decor — Milo Homedecor</title>
+  <meta name="description" content="Curated kitchen decor and accessories from Amazon. Ceramic mugs, cutting boards, spice jars and beautiful everyday objects — selected for aesthetics and function."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://milohomedecor.com/kitchen.html"/>
+  <meta property="og:type"        content="website"/>
+  <meta property="og:url"         content="https://milohomedecor.com/kitchen.html"/>
+  <meta property="og:title"       content="Kitchen Decor — Milo Homedecor"/>
+  <meta property="og:description" content="Curated kitchen objects from Amazon. Ceramic mugs, cutting boards, and beautiful everyday essentials."/>
+  <meta property="og:image"       content="https://milohomedecor.com/images/interior4.jpg"/>
+  <meta name="twitter:card"       content="summary_large_image"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<nav class="site-nav" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="logo">Milo<span>:</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="all-objects.html">All Objects</a></li>
+    <li><a href="living-room.html">Living Room</a></li>
+    <li><a href="bedroom.html">Bedroom</a></li>
+    <li><a href="bathroom.html">Bathroom</a></li>
+    <li><a href="kitchen.html" class="active">Kitchen</a></li>
+    <li><a href="decor.html">Decor</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="breadcrumb-sep">›</span>
+  <span>Kitchen</span>
+</nav>
+
+<section class="cat-hero" aria-label="Kitchen category">
+  <div class="cat-hero-bg">
+    <img src="images/interior4.jpg" alt="Kitchen interior" loading="eager"/>
+  </div>
+  <div class="cat-hero-overlay"></div>
+  <div class="cat-hero-content">
+    <span class="eyebrow eyebrow--light">8 Curated Objects</span>
+    <h1>Kitchen</h1>
+    <p class="cat-hero-desc">Everyday essentials that are beautiful enough to leave on the counter. Cooking meets curation.</p>
+  </div>
+</section>
+
+<section class="section-block" aria-labelledby="k-trending">
+  <div class="sec-head">
+    <span class="eyebrow">Trending on Pinterest</span>
+    <h2 id="k-trending">What the <em>boards</em> are saving</h2>
+  </div>
+  <div class="section-scroll-wrap">
+    <div class="product-row" id="catTrendingGrid"></div>
+  </div>
+</section>
+
+<section class="section-block" aria-labelledby="k-sellers">
+  <div class="sec-head">
+    <span class="eyebrow">Best Sellers</span>
+    <h2 id="k-sellers">The ones everyone <em>loves</em></h2>
+  </div>
+  <div class="section-scroll-wrap">
+    <div class="product-row" id="catBestSellers"></div>
+  </div>
+</section>
+
+<section class="section-block" aria-labelledby="k-u25">
+  <div class="sec-head">
+    <span class="eyebrow">Under $25</span>
+    <h2 id="k-u25">Beautiful &amp; <em>accessible</em></h2>
+  </div>
+  <div class="section-scroll-wrap">
+    <div class="product-row" id="catUnder25"></div>
+  </div>
+</section>
+
+<section aria-labelledby="k-all">
+  <div class="sec-head">
+    <span class="eyebrow">All Kitchen Objects</span>
+    <h2 id="k-all">The full <em>edit</em></h2>
+  </div>
+  <div class="sort-bar" id="sortBar" role="toolbar" aria-label="Sort products">
+    <span class="sort-label">Sort by</span>
+    <div class="sort-options">
+      <button class="sort-btn active" data-sort="rating">Best Rated</button>
+      <button class="sort-btn" data-sort="reviews">Most Reviewed</button>
+      <button class="sort-btn" data-sort="price-asc">Price: Low to High</button>
+      <button class="sort-btn" data-sort="new">New Finds</button>
+    </div>
+    <span class="results-count" id="resultsCount">8 objects</span>
+  </div>
+  <div class="shop-wrap">
+    <div class="product-grid" id="mainGrid"></div>
+  </div>
+</section>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Milo<span>:</span></a>
+      <p>Curated aesthetic home decor finds from Amazon. Pinterest-inspired objects for beautiful, livable spaces.</p>
+    </div>
+    <nav class="footer-col" aria-label="Shop">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="all-objects.html">All Objects</a></li>
+        <li><a href="living-room.html">Living Room</a></li>
+        <li><a href="bedroom.html">Bedroom</a></li>
+        <li><a href="bathroom.html">Bathroom</a></li>
+        <li><a href="kitchen.html">Kitchen</a></li>
+        <li><a href="decor.html">Decor</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Info">
+      <h4>Info</h4>
+      <ul><li><a href="about.html">About Milo</a></li></ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-disclaimer">As an Amazon Associate we earn from qualifying purchases. All product links are affiliate links. Prices and availability are subject to change.</p>
+    <p class="footer-copy">&copy; 2025 Milo Homedecor</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="products.js"></script>
+<script src="main.js"></script>
+<script>
+  const CAT = 'kitchen';
+  const catProducts = getProductsByCategory(CAT);
+  const trendGrid = document.getElementById('catTrendingGrid');
+  if (trendGrid) trendGrid.innerHTML = catProducts.filter(p => p.isTrendingOnPinterest).slice(0,4).map(p => buildCard(p)).join('') || '<p style="color:var(--text-60);font-size:.85rem">Check back soon.</p>';
+  const bsGrid = document.getElementById('catBestSellers');
+  if (bsGrid) bsGrid.innerHTML = catProducts.filter(p => p.isBestSeller).slice(0,4).map(p => buildCard(p)).join('') || '<p style="color:var(--text-60);font-size:.85rem">Coming soon.</p>';
+  const u25Grid = document.getElementById('catUnder25');
+  if (u25Grid) u25Grid.innerHTML = catProducts.filter(p => p.isUnder25).slice(0,4).map(p => buildCard(p)).join('') || '<p style="color:var(--text-60);font-size:.85rem">Coming soon.</p>';
+  const mainGrid = document.getElementById('mainGrid');
+  if (mainGrid) renderGrid(mainGrid, sortProducts(catProducts, 'rating'));
+  const sortBar = document.getElementById('sortBar');
+  if (sortBar && mainGrid) {
+    sortBar.querySelectorAll('.sort-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        sortBar.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderGrid(mainGrid, sortProducts(catProducts, btn.dataset.sort));
+      });
+    });
+  }
+  document.querySelectorAll('.card').forEach((c, i) => setTimeout(() => c.classList.add('visible'), i * 40 + 100));
+</script>
+</body>
+</html>
