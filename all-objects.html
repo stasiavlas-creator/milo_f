@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- SEO -->
+  <title>All Objects — Milo Homedecor</title>
+  <meta name="description" content="Browse all 50 curated home decor objects from Amazon. Filter by room, sort by rating, and find the perfect piece for your home. Pinterest-inspired aesthetic decor."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://milohomedecor.com/all-objects.html"/>
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website"/>
+  <meta property="og:url"         content="https://milohomedecor.com/all-objects.html"/>
+  <meta property="og:title"       content="All Objects — Milo Homedecor"/>
+  <meta property="og:description" content="50 curated home decor objects from Amazon. Filter by room, search, and shop."/>
+  <meta property="og:image"       content="https://milohomedecor.com/images/og-default.jpg"/>
+  <meta name="twitter:card"       content="summary_large_image"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+  <link rel="shortcut icon" href="favicon.svg"/>
+
+  <!-- Google Analytics (replace G-XXXXXXXXXX with your actual ID) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    /* Extra styles for catalog page */
+    .catalog-controls { border-bottom: 1px solid var(--mist); }
+    .sort-bar { border-bottom: none; padding: 0; }
+  </style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav class="site-nav" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="logo">Milo<span>:</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="all-objects.html" class="active">All Objects</a></li>
+    <li><a href="living-room.html">Living Room</a></li>
+    <li><a href="bedroom.html">Bedroom</a></li>
+    <li><a href="bathroom.html">Bathroom</a></li>
+    <li><a href="kitchen.html">Kitchen</a></li>
+    <li><a href="decor.html">Decor</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Breadcrumb -->
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="breadcrumb-sep">›</span>
+  <span>All Objects</span>
+</nav>
+
+
+<!-- ═══ PAGE HEADER ═══ -->
+<div class="page-header">
+  <span class="eyebrow">The full edit</span>
+  <h1>All <em>50</em> Objects</h1>
+  <p>Every curated object in the Milo archive — Pinterest-inspired home decor finds, all available on Amazon.</p>
+</div>
+
+
+<!-- ═══ CATALOG CONTROLS ═══ -->
+<div class="catalog-controls" role="search" aria-label="Search and filter products">
+
+  <!-- Search -->
+  <div class="catalog-top">
+    <div class="search-field">
+      <svg class="search-field-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search objects, rooms, descriptions…"
+        aria-label="Search products"
+        autocomplete="off"
+      />
+    </div>
+    <span class="results-count" id="resultsCount">50 objects</span>
+  </div>
+
+  <!-- Category pills -->
+  <div class="cat-pills" id="catPills" role="group" aria-label="Filter by category">
+    <button class="cat-pill active" data-cat="all">All Rooms</button>
+    <button class="cat-pill" data-cat="living-room">Living Room</button>
+    <button class="cat-pill" data-cat="bedroom">Bedroom</button>
+    <button class="cat-pill" data-cat="bathroom">Bathroom</button>
+    <button class="cat-pill" data-cat="kitchen">Kitchen</button>
+    <button class="cat-pill" data-cat="decor">Decor</button>
+  </div>
+
+  <!-- Sort -->
+  <div class="sort-bar" id="sortBar" role="toolbar" aria-label="Sort products">
+    <span class="sort-label">Sort by</span>
+    <div class="sort-options">
+      <button class="sort-btn active" data-sort="new">New Finds</button>
+      <button class="sort-btn" data-sort="rating">Best Rated</button>
+      <button class="sort-btn" data-sort="reviews">Most Reviewed</button>
+      <button class="sort-btn" data-sort="price-asc">Price: Low to High</button>
+      <button class="sort-btn" data-sort="price-desc">Price: High to Low</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══ PRODUCT GRID ═══ -->
+<div class="shop-wrap" style="padding-top:2.5rem">
+  <div class="product-grid" id="catalogGrid"></div>
+  <div class="empty-state" id="emptyState" style="display:none">
+    <p>No objects found matching your search.</p>
+  </div>
+</div>
+
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Milo<span>:</span></a>
+      <p>Curated aesthetic home decor finds from Amazon. Pinterest-inspired objects for beautiful, livable spaces.</p>
+    </div>
+    <nav class="footer-col" aria-label="Shop">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="all-objects.html">All Objects</a></li>
+        <li><a href="living-room.html">Living Room</a></li>
+        <li><a href="bedroom.html">Bedroom</a></li>
+        <li><a href="bathroom.html">Bathroom</a></li>
+        <li><a href="kitchen.html">Kitchen</a></li>
+        <li><a href="decor.html">Decor</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Info">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="about.html">About Milo</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-disclaimer">As an Amazon Associate we earn from qualifying purchases. All product links are affiliate links. Prices and availability are subject to change.</p>
+    <p class="footer-copy">&copy; 2025 Milo Homedecor</p>
+  </div>
+</footer>
+
+
+<!-- ═══ SCRIPTS ═══ -->
+<script src="config.js"></script>
+<script src="products.js"></script>
+<script src="main.js"></script>
+<script>
+  const grid    = document.getElementById('catalogGrid');
+  const countEl = document.getElementById('resultsCount');
+  const empty   = document.getElementById('emptyState');
+
+  let allFiltered = [...PRODUCTS];
+  let activeCategory = 'all';
+  let activeSort = 'new';
+  let searchQuery = '';
+
+  function applyFilters() {
+    let result = [...PRODUCTS];
+
+    // Category filter
+    if (activeCategory !== 'all') {
+      result = result.filter(p => p.category === activeCategory);
+    }
+
+    // Search filter
+    if (searchQuery) {
+      const q = searchQuery.toLowerCase();
+      result = result.filter(p =>
+        p.name.toLowerCase().includes(q) ||
+        p.description.toLowerCase().includes(q) ||
+        p.category.toLowerCase().includes(q) ||
+        (p.badge && p.badge.toLowerCase().includes(q))
+      );
+    }
+
+    // Sort
+    result = sortProducts(result, activeSort);
+
+    allFiltered = result;
+
+    // Update UI
+    if (countEl) countEl.textContent = result.length + ' object' + (result.length !== 1 ? 's' : '');
+    if (empty) empty.style.display = result.length ? 'none' : 'block';
+
+    renderGrid(grid, result);
+
+    // Reveal cards
+    grid.querySelectorAll('.card').forEach((c, i) => {
+      setTimeout(() => c.classList.add('visible'), i * 30 + 50);
+    });
+  }
+
+  /* Search */
+  const searchInput = document.getElementById('searchInput');
+  if (searchInput) {
+    let debounce;
+    searchInput.addEventListener('input', () => {
+      clearTimeout(debounce);
+      debounce = setTimeout(() => {
+        searchQuery = searchInput.value.trim();
+        applyFilters();
+      }, 220);
+    });
+  }
+
+  /* Category pills */
+  const catPills = document.getElementById('catPills');
+  if (catPills) {
+    catPills.querySelectorAll('.cat-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        catPills.querySelectorAll('.cat-pill').forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        activeCategory = pill.dataset.cat;
+        applyFilters();
+      });
+    });
+  }
+
+  /* Sort */
+  const sortBar = document.getElementById('sortBar');
+  if (sortBar) {
+    sortBar.querySelectorAll('.sort-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        sortBar.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeSort = btn.dataset.sort;
+        applyFilters();
+      });
+    });
+  }
+
+  /* Initial render */
+  applyFilters();
+</script>
+
+</body>
+</html>
