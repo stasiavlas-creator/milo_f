@@ -33,8 +33,8 @@
 })();
 
 /* ── Card reveal on scroll ── */
-(function initCardReveal() {
-  const cards = document.querySelectorAll('.card');
+function initCardReveal() {
+  const cards = document.querySelectorAll('.card:not(.visible)');
   if (!cards.length) return;
 
   const io = new IntersectionObserver((entries) => {
@@ -49,16 +49,15 @@
   }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
   cards.forEach(c => io.observe(c));
-})();
+}
+initCardReveal();
 
 /* ── Render star rating ── */
 function renderStars(rating) {
-  const full = Math.floor(rating);
-  const half = rating % 1 >= 0.5;
-  const empty = 5 - full - (half ? 1 : 0);
+  const full  = rating >= 4.5 ? 5 : 4;
+  const empty = 5 - full;
   let html = '<span class="stars" aria-hidden="true">';
   html += '★'.repeat(full);
-  if (half) html += '⯨';
   html += '☆'.repeat(empty);
   html += '</span>';
   return html;
