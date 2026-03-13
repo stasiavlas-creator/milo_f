@@ -1336,9 +1336,11 @@ h1, h2, h3, h4 {
   .room-grid { grid-template-columns: repeat(3, 1fr); }
 
   /* Lookbook: stack vertically on tablet */
-  .lookbook-inner { flex-direction: column; gap: 2.5rem; }
+  .lookbook-inner { flex-direction: column; gap: 2.5rem; align-items: stretch; }
   .lookbook-photo { flex: none; width: 100%; }
-  .lookbook-products .product-row--carousel .card { flex: 0 0 calc(33.33% - 0.93rem); }
+  /* When stacked, products must fill full width or carousel overflows */
+  .lookbook-products { width: 100%; }
+  .lookbook-products .product-row--carousel .card { flex: 0 0 calc(50% - 0.7rem); }
 
   /* Carousel: 2 cards visible on tablet */
   .product-row--carousel .card { flex: 0 0 calc(50% - 0.7rem); }
@@ -1411,8 +1413,9 @@ h1, h2, h3, h4 {
 
   /* Lookbook: full-width photo on mobile */
   .lookbook-section { padding: 4rem var(--pad-x); }
-  .lookbook-inner { flex-direction: column; gap: 2rem; }
+  .lookbook-inner { flex-direction: column; gap: 2rem; align-items: stretch; }
   .lookbook-photo { flex: none; width: 100%; }
+  .lookbook-products { width: 100%; }
   .lookbook-products .product-row--carousel .card { flex: 0 0 calc(50% - 0.7rem); }
 
   /* Carousel: 2 cards on mobile */
