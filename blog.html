@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name='impact-site-verification' value='cb9bd9bb-f796-4c8e-8fba-178b033a031e'/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- SEO -->
+  <title>Blog — Milo Homedecor</title>
+  <meta name="description" content="Decor guides, room-by-room sources, and style inspiration from Milo Homedecor. Curated ideas for every space — all linked to Amazon."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://milohomedecor.com/blog.html"/>
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website"/>
+  <meta property="og:url"         content="https://milohomedecor.com/blog.html"/>
+  <meta property="og:title"       content="Blog — Milo Homedecor"/>
+  <meta property="og:description" content="Decor guides, room sources, and style ideas from Milo. Curated finds for every space."/>
+  <meta property="og:image"       content="https://milohomedecor.com/images/living-room-hero.jpg"/>
+  <meta name="twitter:card"       content="summary_large_image"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+  <link rel="shortcut icon" href="favicon.svg"/>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SX7KYGPZ8P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SX7KYGPZ8P');
+  </script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css?v=3"/>
+  <style>
+    /* ── Blog index ── */
+    .blog-hero {
+      padding: 5rem 5vw 3.5rem;
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .blog-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.15;
+      margin: 0.6rem 0 1rem;
+    }
+    .blog-hero p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--ink);
+      opacity: .75;
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 3rem 5vw 5rem;
+    }
+    @media (max-width: 900px) {
+      .blog-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 580px) {
+      .blog-grid { grid-template-columns: 1fr; gap: 1.5rem; padding: 2rem 5vw 4rem; }
+    }
+
+    .blog-card {
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      border-radius: 4px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 1px 4px rgba(26,14,8,.06);
+      transition: transform .25s, box-shadow .25s;
+    }
+    .blog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(26,14,8,.10);
+    }
+    .blog-card-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+    }
+    .blog-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .5s;
+    }
+    .blog-card:hover .blog-card-img img {
+      transform: scale(1.04);
+    }
+    .blog-card-body {
+      padding: 1.4rem 1.5rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: .5rem;
+      flex: 1;
+    }
+    .blog-tag {
+      font-size: .65rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--terra);
+      font-weight: 500;
+    }
+    .blog-card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 400;
+      line-height: 1.35;
+      color: var(--dark);
+    }
+    .blog-card-excerpt {
+      font-size: .82rem;
+      line-height: 1.65;
+      color: var(--ink);
+      opacity: .7;
+      flex: 1;
+      margin-top: .2rem;
+    }
+    .blog-card-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      margin-top: 1rem;
+      font-size: .72rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--dark);
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .blog-card-cta svg { transition: transform .2s; }
+    .blog-card:hover .blog-card-cta svg { transform: translateX(3px); }
+  </style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav class="site-nav" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="logo">Milo<span>:</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="all-objects.html">All Objects</a></li>
+    <li><a href="living-room.html">Living Room</a></li>
+    <li><a href="bedroom.html">Bedroom</a></li>
+    <li><a href="bathroom.html">Bathroom</a></li>
+    <li><a href="kitchen.html">Kitchen</a></li>
+    <li><a href="decor.html">Decor</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="blog.html" class="active">Blog</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Breadcrumb -->
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="breadcrumb-sep">›</span>
+  <span>Blog</span>
+</nav>
+
+
+<!-- ═══ BLOG HERO ═══ -->
+<div class="blog-hero">
+  <span class="eyebrow">The Milo Edit</span>
+  <h1>Decor guides &amp; <em>style sources</em></h1>
+  <p>Room-by-room decor guides, curated source lists, and styling ideas — all linked directly to Amazon so you can shop without the search.</p>
+</div>
+
+
+<!-- ═══ BLOG GRID ═══ -->
+<section aria-label="Blog articles">
+  <div class="blog-grid">
+
+    <a class="blog-card" href="blog-full-room-decor.html">
+      <div class="blog-card-img">
+        <img src="images/living-room-hero.jpg" alt="Full room decor" loading="lazy"/>
+      </div>
+      <div class="blog-card-body">
+        <span class="blog-tag">Room Guide</span>
+        <h2 class="blog-card-title">Full Room Decor Sources Hub</h2>
+        <p class="blog-card-excerpt">Every object you need to pull a full room together — from statement mirrors and lamps to the smallest finishing touches. One page, fully sourced.</p>
+        <span class="blog-card-cta">
+          Read guide
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+      </div>
+    </a>
+
+    <a class="blog-card" href="blog-kitchen-decor.html">
+      <div class="blog-card-img">
+        <img src="images/kitchen-hero.jpg" alt="Kitchen decor" loading="lazy"/>
+      </div>
+      <div class="blog-card-body">
+        <span class="blog-tag">Kitchen</span>
+        <h2 class="blog-card-title">Kitchen Decor Sources Collection</h2>
+        <p class="blog-card-excerpt">The objects that make a kitchen feel considered rather than functional. Ceramic bowls, statement cutlery, coffee stations — curated and ready to shop.</p>
+        <span class="blog-card-cta">
+          Read guide
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+      </div>
+    </a>
+
+    <a class="blog-card" href="blog-cottage-vintage.html">
+      <div class="blog-card-img">
+        <img src="images/interior1.png" alt="Cottage and vintage decor" loading="lazy"/>
+      </div>
+      <div class="blog-card-body">
+        <span class="blog-tag">Style Guide</span>
+        <h2 class="blog-card-title">Cottage &amp; Vintage Decor Sources</h2>
+        <p class="blog-card-excerpt">Soft textures, organic shapes, and earthy tones that bring that lived-in warmth. Everything you need for a cozy, vintage-inspired interior.</p>
+        <span class="blog-card-cta">
+          Read guide
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+      </div>
+    </a>
+
+    <a class="blog-card" href="blog-home-organization.html">
+      <div class="blog-card-img">
+        <img src="images/interior-new-5.jpg" alt="Home organization" loading="lazy"/>
+      </div>
+      <div class="blog-card-body">
+        <span class="blog-tag">Organization</span>
+        <h2 class="blog-card-title">Home Organization &amp; Clutter Fixes</h2>
+        <p class="blog-card-excerpt">Organization that looks as good as it functions. Trays, shelves, baskets and storage solutions that keep surfaces clear and spaces beautiful.</p>
+        <span class="blog-card-cta">
+          Read guide
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+      </div>
+    </a>
+
+    <a class="blog-card" href="blog-small-entryway.html">
+      <div class="blog-card-img">
+        <img src="images/interior-new-7.jpg" alt="Small entryway solutions" loading="lazy"/>
+      </div>
+      <div class="blog-card-body">
+        <span class="blog-tag">Small Spaces</span>
+        <h2 class="blog-card-title">Small Entryway &amp; Small Space Solutions</h2>
+        <p class="blog-card-excerpt">First impressions matter. Smart, stylish picks that maximize small entryways and compact spaces — mirrors, lighting, multipurpose pieces.</p>
+        <span class="blog-card-cta">
+          Read guide
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+      </div>
+    </a>
+
+    <a class="blog-card" href="blog-bathroom-storage.html">
+      <div class="blog-card-img">
+        <img src="images/bathroom-hero.jpg" alt="Bathroom storage" loading="lazy"/>
+      </div>
+      <div class="blog-card-body">
+        <span class="blog-tag">Bathroom</span>
+        <h2 class="blog-card-title">Bathroom Storage &amp; Utility Fixes</h2>
+        <p class="blog-card-excerpt">Turn your bathroom into a spa-like retreat. Every object to organize, beautify, and scent your space — shelves, trays, diffusers and more.</p>
+        <span class="blog-card-cta">
+          Read guide
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Milo<span>:</span></a>
+      <p>Curated aesthetic home decor finds from Amazon. Pinterest-inspired objects for beautiful, livable spaces.</p>
+    </div>
+    <nav class="footer-col" aria-label="Shop">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="all-objects.html">All Objects</a></li>
+        <li><a href="living-room.html">Living Room</a></li>
+        <li><a href="bedroom.html">Bedroom</a></li>
+        <li><a href="bathroom.html">Bathroom</a></li>
+        <li><a href="kitchen.html">Kitchen</a></li>
+        <li><a href="decor.html">Decor</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Info">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="about.html">About Milo</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-disclaimer">As an Amazon Associate we earn from qualifying purchases. All product links are affiliate links. Prices and availability are subject to change.</p>
+    <p class="footer-copy">&copy; 2025 Milo Homedecor</p>
+  </div>
+</footer>
+
+
+<!-- ═══ SCRIPTS ═══ -->
+<script src="config.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
